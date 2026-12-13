@@ -153,3 +153,6 @@ public class SpringSecurityDemoApplication {
 <img width="1600" height="786" alt="image" src="https://github.com/user-attachments/assets/6dc3997f-ca68-4371-a9ae-aef85e9a95b8" />
 
 <img width="1600" height="791" alt="image" src="https://github.com/user-attachments/assets/83b2111e-13d3-498f-aa6e-327657e19e59" />
+
+# RESULT
+Thus, Spring Security was successfully configured in a Spring Boot application using Basic Authentication and role-based access control. Public and secured REST endpoints were created and tested, and access permissions were verified using different user roles.
